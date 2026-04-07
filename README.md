@@ -25,6 +25,9 @@ dotnet run
 
 Acesse `http://localhost:5000/swagger` para testar os endpoints.
 
+<img width="1460" height="756" alt="image" src="https://github.com/user-attachments/assets/24e22d54-6ffc-4ed1-8971-95c8c78f944d" />
+
+
 --- 
 ## 📦 Entrega
 
