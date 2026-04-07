@@ -18,7 +18,12 @@ dotnet ef migrations add InitialCreate
 dotnet ef database update
 ```
 
-3. Execute a aplicação:
+3. Execute a configuração de Desenvolvedor:
+```bash
+$Env:ASPNETCORE_ENVIRONMENT = "Development"
+```
+
+4. Execute a aplicação:
 ```bash
 dotnet run
 ```
